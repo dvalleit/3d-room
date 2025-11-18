@@ -1,0 +1,3 @@
+/Users/diegovallejos/Repos/3d/room/build/CMakeFiles/Room3D.dir
+/Users/diegovallejos/Repos/3d/room/build/CMakeFiles/edit_cache.dir
+/Users/diegovallejos/Repos/3d/room/build/CMakeFiles/rebuild_cache.dir
